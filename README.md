@@ -1,7 +1,7 @@
 ## Hey, I am [Divyansh](https://divyanshraj.onrender.com/) 👋
 
 I am in my final year of bachelor of technology. 
-- 🔭 I’m currently working on [EraCrux](https://www.eracrux.com/).
+- 🔭 I’m currently working on [EraCrux](https://www.eracrux.vercel.app/).
 - 🌱 I’m currently learning about WebRTC & Low Level Programming.
 - 💬 Ask me about web development and Data Structures and Algorithms.
 - 📫 How to reach me: [Twitter](https://twitter.com/divyanshraj04).
